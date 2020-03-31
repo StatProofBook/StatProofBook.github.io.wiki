@@ -43,7 +43,7 @@ When adding a proof or definition to "The Book of Statistical Proofs", please tr
 
 For filling in [[metadata fields|Metadata Fields]] containing **hierarchy information**, locating a proof or definition in the currently accepted page hierarchy, please consult the [Table of Contents](https://statproofbook.github.io/I/Table_of_Contents).
 
-[Example proof](https://statproofbook.github.io/P/glm-mle):
+* Example: "[Maximum likelihood estimation for the general linear model](https://statproofbook.github.io/P/glm-mle)" (Proof)
 
 ```yaml
 title: "Maximum likelihood estimation for the general linear model"
@@ -53,7 +53,7 @@ topic: "General linear model"
 theorem: "Maximum likelihood estimation"
 ```
 
-[Example definition](https://statproofbook.github.io/D/pdf):
+* Example: "[Probability density function](https://statproofbook.github.io/D/pdf)" (Definition)
 
 ```yaml
 title: "Probability density function"
