@@ -8,4 +8,4 @@ Here, we collect any information useful for adding content to [The Book of Stati
 * [[Naming Conventions]]: gives guidelines for choosing the title and shortcut of a submission
 * [[Citing Conventions]]: gives examples for referencing the source of a proof or definition
 * [[Using LaTeX and MathJax]]: lists some rules and recommendations regaring LaTeX typesetting
-* [[Using the index page generator]]: explains how to update the index pages using Python
+* [[Updating the Index Pages]]: explains how to manually and automatically update the index pages
