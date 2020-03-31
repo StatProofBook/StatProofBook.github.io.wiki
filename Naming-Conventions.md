@@ -37,3 +37,28 @@ When adding a proof or definition to "The Book of Statistical Proofs", please tr
    There are exceptions to this, especially when there are there is a concept which allows for the definition of sub-concepts.
 
    * Example: `ent-cond` (for "[Conditional entropy](https://statproofbook.github.io/D/ent-cond)").
+
+
+# Table of Contents
+
+For filling in [[metadata fields|Metadata Fields]] containing **hierarchy information**, locating a proof or definition in the currently accepted page hierarchy, please consult the [Table of Contents](https://statproofbook.github.io/I/Table_of_Contents).
+
+[Example proof](https://statproofbook.github.io/P/glm-mle):
+
+```yaml
+title: "Maximum likelihood estimation for the general linear model"
+chapter: "Statistical Models"
+section: "Normal data"
+topic: "General linear model"
+theorem: "Maximum likelihood estimation"
+```
+
+[Example definition](https://statproofbook.github.io/D/pdf):
+
+```yaml
+title: "Probability density function"
+chapter: "General Theorems"
+section: "Probability theory"
+topic: "Probability distributions"
+definition: "Probability density function"
+```
