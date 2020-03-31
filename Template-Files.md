@@ -38,7 +38,7 @@ username: "StatProofBook"
 ---
 ```
 
-The second section (currently starting from line 31) consists of the **proof itself** and is written in [Markdown](https://en.wikipedia.org/wiki/Markdown) and [LaTeX](https://en.wikipedia.org/wiki/LaTeX). When you edit this section, observe our advice for [[using LaTeX|Using LaTeX in the StatProofBook]], e.g. be sure to use `$...$` for in-line math, `$$...$$` for stand-alone equations and give a label to each equation.
+The second section (currently starting from line 31) consists of the **proof itself** and is written in [Markdown](https://en.wikipedia.org/wiki/Markdown) and [LaTeX](https://en.wikipedia.org/wiki/LaTeX). When you edit this section, observe our advice for [[using LaTeX|Using LaTeX and MathJax]], e.g. be sure to use `$...$` for in-line math, `$$...$$` for stand-alone equations and give a label to each equation.
 
 ```tex
 **Theorem:** Let there be [something](/D/-temp-). Then
@@ -97,7 +97,7 @@ username: "StatProofBook"
 ---
 ```
 
-The second section (currently starting from line 31) consists of the **definition itself** and is written in [Markdown](https://en.wikipedia.org/wiki/Markdown) and [LaTeX](https://en.wikipedia.org/wiki/LaTeX). When you edit this section, observe our advice for [[using LaTeX|Using LaTeX in the StatProofBook]], e.g. be sure to use `$...$` for in-line math, `$$...$$` for stand-alone equations and give a label to each equation.
+The second section (currently starting from line 31) consists of the **definition itself** and is written in [Markdown](https://en.wikipedia.org/wiki/Markdown) and [LaTeX](https://en.wikipedia.org/wiki/LaTeX). When you edit this section, observe our advice for [[using LaTeX|Using LaTeX and MathJax]], e.g. be sure to use `$...$` for in-line math, `$$...$$` for stand-alone equations and give a label to each equation.
 
 ```tex
 **Definition:** An entity is called something, if
