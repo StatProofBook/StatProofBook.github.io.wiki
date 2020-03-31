@@ -38,7 +38,7 @@ username: "StatProofBook"
 ---
 ```
 
-The second section (currently starting from line 31) consists of the **proof itself** and is written in [Markdown](https://en.wikipedia.org/wiki/Markdown) and [LaTeX](https://en.wikipedia.org/wiki/LaTeX). When you edit this section, observe our advice for [[using LaTeX on the website|Using LaTeX in the StatProofBook]], e.g. be sure to use `$...$` for in-line math, `$$...$$` for stand-alone equations and give a label to each equation.
+The second section (currently starting from line 31) consists of the **proof itself** and is written in [Markdown](https://en.wikipedia.org/wiki/Markdown) and [LaTeX](https://en.wikipedia.org/wiki/LaTeX). When you edit this section, observe our advice for [[using LaTeX|Using LaTeX in the StatProofBook]], e.g. be sure to use `$...$` for in-line math, `$$...$$` for stand-alone equations and give a label to each equation.
 
 ```tex
 **Theorem:** Let there be [something](/D/-temp-). Then
@@ -64,7 +64,7 @@ which completes the proof of \eqref{eq:Theorem}.
 
 * Download: [Definition Template](https://raw.githubusercontent.com/StatProofBook/StatProofBook.github.io/master/D/-temp-.md)
 
-The first section (currently up to line 28) consists of **definition metadata** and is written in [YAML](https://en.wikipedia.org/wiki/YAML). When you edit this section, fill in as many fields of the [[metadata specification|Metadata Fields]] as you can, because this will ease cross-referencing in the archive and make proof properties machine-readable.
+The first section (currently up to line 28) consists of **definition metadata** and is written in [YAML](https://en.wikipedia.org/wiki/YAML). When you edit this section, fill in as many fields of the [[metadata specification|Metadata Fields]] as you can, because this will ease cross-referencing in the archive and make definition properties machine-readable.
 
 ```yaml
 ---
@@ -97,7 +97,7 @@ username: "StatProofBook"
 ---
 ```
 
-The second section (currently starting from line 31) consists of the **definition itself** and is written in [Markdown](https://en.wikipedia.org/wiki/Markdown) and [LaTeX](https://en.wikipedia.org/wiki/LaTeX). When you edit this section, observe our advice for [[using LaTeX on the website|Using LaTeX in the StatProofBook]], e.g. be sure to use `$...$` for in-line math, `$$...$$` for stand-alone equations and give a label to each equation.
+The second section (currently starting from line 31) consists of the **definition itself** and is written in [Markdown](https://en.wikipedia.org/wiki/Markdown) and [LaTeX](https://en.wikipedia.org/wiki/LaTeX). When you edit this section, observe our advice for [[using LaTeX|Using LaTeX in the StatProofBook]], e.g. be sure to use `$...$` for in-line math, `$$...$$` for stand-alone equations and give a label to each equation.
 
 ```tex
 **Definition:** An entity is called something, if
