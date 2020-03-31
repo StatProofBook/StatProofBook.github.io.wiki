@@ -33,7 +33,7 @@ e_mail: "joram.soch@bccn-berlin.de"
 date: 2019-09-27 16:40:00
 ```
 
-The field `date` is **required** and contains date and time in the [ISO date format](https://en.wikipedia.org/wiki/ISO_8601) "YYYY-MM-DD HH:MM:SS". The field `author` is **required**, but you may use an alias, pseudonym or [GitHub](https://github.com/) username (see below), if you do not want to share your personal name. The fields `affiliation` and `e_mail` are **optional**, but sharing contact information is highly advisable for questions regarding your submission.
+The field `date` is **required** and contains date and time in the [ISO date format](https://en.wikipedia.org/wiki/ISO_8601) `YYYY-MM-DD HH:MM:SS`. The field `author` is **required**, but you may use an alias, pseudonym or [GitHub](https://github.com/) username (see below), if you do not want to share your personal name. The fields `affiliation` and `e_mail` are **optional**, but sharing contact information is highly advisable for questions regarding your submission.
 
 
 # 3. Hierarchy information locating a page in the [Table of Contents](https://statproofbook.github.io/I/Table_of_Contents)
