@@ -1,4 +1,4 @@
-The easiest way to write a proof or definition for "The Book of Statistical Proofs" is to duplicate the [proof template](https://raw.githubusercontent.com/StatProofBook/StatProofBook.github.io/master/P/-temp-.md) or [definition template](https://raw.githubusercontent.com/StatProofBook/StatProofBook.github.io/master/D/-temp-.md) file, go through and edit them from top to bottom. Essentially, these proof template consists of two sections.
+The easiest way to write a proof or definition for "The Book of Statistical Proofs" is to duplicate the [proof template](https://raw.githubusercontent.com/StatProofBook/StatProofBook.github.io/master/P/-temp-.md) or [definition template](https://raw.githubusercontent.com/StatProofBook/StatProofBook.github.io/master/D/-temp-.md) file, go through and edit them from top to bottom. Essentially, each of these proof templates consists of two sections.
 
 
 # Proof Template
