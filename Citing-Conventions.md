@@ -107,6 +107,48 @@ which gives rise to the following output:
 * ProofWiki (2020): "Moment Generating Function of Gaussian Distribution"; in: *ProofWiki*, retrieved on 2020-03-03; URL: <https://proofwiki.org/wiki/Moment_Generating_Function_of_Gaussian_Distribution>.
 
 
+# Citing StackExchange
+
+* Example: "[Logarithmic expectation of the gamma distribution](https://statproofbook.github.io/P/gam-logmean)"
+
+[StackExchange answers](https://stackexchange.com/) may be cited as follows
+
+```yaml
+sources:
+  - authors: "whuber"
+    year: 2018
+    title: "What is the expected value of the logarithm of Gamma distribution?"
+    in: "StackExchange CrossValidated"
+    pages: "retrieved on 2020-05-25"
+    url: "https://stats.stackexchange.com/questions/370880/what-is-the-expected-value-of-the-logarithm-of-gamma-distribution"
+```
+
+which gives rise to the following output:
+
+* whuber (2018): "What is the expected value of the logarithm of Gamma distribution?"; in: *StackExchange CrossValidated*, retrieved on 2020-03-03; URL: <https://stats.stackexchange.com/questions/370880/what-is-the-expected-value-of-the-logarithm-of-gamma-distribution>.
+
+
+# Citing YouTube
+
+* Example: "[Variance of the gamma distribution](https://statproofbook.github.io/P/gam-var)"
+
+[YouTube videos](https://www.youtube.com/) may be cited as follows
+
+```yaml
+sources:
+  - authors: "Turlapaty, Anish"
+    year: 2013
+    title: "Gamma random variable: mean & variance"
+    in: "YouTube"
+    pages: "retrieved on 2020-05-19"
+    url: "https://www.youtube.com/watch?v=Sy4wP-Y2dmA"
+```
+
+which gives rise to the following output:
+
+* Turlapaty, Anish (2013): "Gamma random variable: mean & variance"; in: *YouTube*, retrieved on 2020-05-19; URL: <https://www.youtube.com/watch?v=Sy4wP-Y2dmA>. 
+
+
 # Not citing a source
 
 * Example: "[Log model evidence for the Poisson distribution with exposure values](https://statproofbook.github.io/P/poissexp-lme)"
@@ -121,4 +163,4 @@ which gives rise to the following output:
 
 * original work
 
-A submission file does not have to reference a source. If the proof or definition is mathematically sound and statistically correct, the file may still be added to the archive.
+A submission file does not have to reference a source. If the proof or definition is mathematically sound and statistically correct – which is, of course, decided by the community editing the archive –, the file may still be added to the archive.
