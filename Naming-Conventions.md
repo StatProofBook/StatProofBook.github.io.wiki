@@ -48,7 +48,7 @@ For filling in [[metadata fields|Metadata Fields]] containing **hierarchy inform
 ```yaml
 title: "Maximum likelihood estimation for the general linear model"
 chapter: "Statistical Models"
-section: "Normal data"
+section: "Multivariate normal data"
 topic: "General linear model"
 theorem: "Maximum likelihood estimation"
 ```
@@ -59,6 +59,6 @@ theorem: "Maximum likelihood estimation"
 title: "Probability density function"
 chapter: "General Theorems"
 section: "Probability theory"
-topic: "Probability distributions"
+topic: "Probability functions"
 definition: "Probability density function"
 ```
