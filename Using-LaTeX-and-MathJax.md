@@ -37,6 +37,18 @@ f_X(x) = \frac{1}{\sqrt{(2 \pi)^n |\Sigma|}} \cdot \exp \left[ -\frac{1}{2} (x-\
 $$
 ```
 
+5. You can then reference them in in-line math or other equations using `\eqref{eq:XYZ}`, [e.g.](https://statproofbook.github.io/P/mvn-ltt)
+
+```tex
+$$ \label{eq:y-mgf-s2}
+\begin{split}
+M_y(t) &\overset{\eqref{eq:y-mgf-s1}}{=} \exp \left[ t^\mathrm{T} b \right] \cdot M_x(At) \\
+&\overset{\eqref{eq:mvn-mgf}}{=} \exp \left[ t^\mathrm{T} b \right] \cdot \exp \left[ t^\mathrm{T} A \mu + \frac{1}{2} t^\mathrm{T} A \Sigma A^\mathrm{T} t \right] \\
+&= \exp \left[ t^\mathrm{T} \left( A \mu + b \right) + \frac{1}{2} t^\mathrm{T} A \Sigma A^\mathrm{T} t \right] \; .
+\end{split}
+$$
+```
+
 
 # Things to avoid
 
