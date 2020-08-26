@@ -154,7 +154,7 @@ which gives rise to the following output:
 
 * Example: "[Log model evidence for the Poisson distribution with exposure values](https://statproofbook.github.io/P/poissexp-lme)"
 
-The source [[metadata field|Metadata Fields]] can be left empty
+The [[source metadata field|Metadata-Fields#4-sources-used-when-writing-down-this-proof-or-definition]] can be left empty
 
 ```yaml
 sources:
@@ -164,4 +164,23 @@ which gives rise to the following output:
 
 * original work
 
-A submission file does not have to reference a source. If the proof or definition is mathematically sound and statistically correct – which is, of course, decided by the community editing the archive –, the file may still be added to the archive.
+
+# Frequently asked questions
+
+*Is it required that my proof or definition file contains a source?*
+
+No, a submission file does not have to reference a source. If the proof or definition is mathematically sound and statistically correct – which is, of course, decided by the community editing the archive –, the file may still be added to the archive.
+
+*What must be fulfilled for adding a source to a proof or definition?*
+
+If it is added to a [[definition file|Template-Files#definition-template]],
+* then the source must contain the definition.
+  * Example: "[Moment-generating function](https://statproofbook.github.io/D/mgf)"
+
+If it is added to a [[proof file|Template-Files#proof-template]],
+* then the source must state the theorem; 
+  * Example: "[Cumulative distribution function of the normal distribution](https://statproofbook.github.io/P/norm-cdf)"
+* or the source must include a proof of the theorem; 
+  * Example: "[Linear transformation theorem for the multivariate normal distribution](https://statproofbook.github.io/P/mvn-ltt)"
+* or the source must include some statement(s) used when proving the theorem.
+  * Example: "[Partition of the log model evidence into accuracy and complexity](https://statproofbook.github.io/P/lme-anc)"
