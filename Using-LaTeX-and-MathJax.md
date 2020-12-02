@@ -1,4 +1,4 @@
-Source code for proofs and definitions in "The Book of Statistical Proofs" uses a combination of [Markdown](https://en.wikipedia.org/wiki/Markdown), [MathJax](https://en.wikipedia.org/wiki/MathJax) and [LaTeX](https://en.wikipedia.org/wiki/LaTeX). On this page, we collect a set of rules, recommendations and suggestions for applying LaTeX markup to typeset formulas. For more information, see the [[suggested notation for the StatProofBook|Suggested Notation]].
+The source code for proofs and definitions in "The Book of Statistical Proofs" uses a combination of [Markdown](https://en.wikipedia.org/wiki/Markdown), [MathJax](https://en.wikipedia.org/wiki/MathJax) and [LaTeX](https://en.wikipedia.org/wiki/LaTeX). On this page, we collect a set of rules and recommendations for applying LaTeX markup to typeset formulas. For more information, see the [[suggested notation for the StatProofBook|Suggested Notation]].
 
 
 # Basic rules
@@ -59,3 +59,7 @@ $$
 2. **Do not** use two consecutive curly opening braces (`{{`) in any equation, because it will cause a build error.
 
    Solution: Put a space between the two braces in order to avoid the build error: `{ {`.
+
+3. **Do not** put anything after `$$` ending a stand-alone equation, because the equation will be displayed incorrectly.
+
+   Solution: Always leave an empty line after `$$`. Put `\; ,`, `\; ;` or `\; .` into the equation.
