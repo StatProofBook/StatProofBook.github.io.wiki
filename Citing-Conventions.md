@@ -169,7 +169,7 @@ which gives rise to the following output:
 
 *Is it required that my proof or definition file contains a source?*
 
-No, a submission file does not have to reference a source. If the proof or definition is mathematically sound and statistically correct – which is, of course, decided by the community editing the archive –, the file may still be added to the archive.
+No, a submission file does not have to reference a source. If the proof or definition is mathematically sound and statistically correct – which is, of course, decided by the community editing the archive –, the file may still be added to the archive. Also see: [[What does "original work" mean?]]
 
 *What must be fulfilled for adding a source to a proof or definition?*
 
@@ -184,3 +184,12 @@ If it is added to a [[proof file|Template-Files#proof-template]],
   * Example: "[Linear transformation theorem for the multivariate normal distribution](https://statproofbook.github.io/P/mvn-ltt)"
 * or the source must include some statement(s) used when proving the theorem.
   * Example: "[Partition of the log model evidence into accuracy and complexity](https://statproofbook.github.io/P/lme-anc)"
+
+*Is there something else I need to take care of?*
+
+Please make sure that the title of your reference does not contain:
+* greek letters such as `α, β, γ`;
+* the power symbol, i.e. `^`;
+* backslashes, i.e. `\` or `\\`.
+
+While those characters are unproblematic [for display online](https://statproofbook.github.io/), they will cause problems [when writing StatProofBook content into a LaTeX/PDF document](https://github.com/StatProofBook/StatProofBookTools/blob/master/write_book.py).
