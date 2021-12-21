@@ -162,7 +162,7 @@ sources:
 
 which gives rise to the following output:
 
-* original work
+* [original work](https://github.com/StatProofBook/StatProofBook.github.io/wiki/What-does-%22original-work%22-mean%3F)
 
 
 # Frequently asked questions
