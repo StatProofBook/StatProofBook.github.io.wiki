@@ -36,7 +36,7 @@ date: 2019-09-27 16:40:00
 The field `date` is **required** and contains date and time in the [ISO date format](https://en.wikipedia.org/wiki/ISO_8601) `YYYY-MM-DD HH:MM:SS`. The field `author` is **required**, but you may use an alias, pseudonym or [GitHub](https://github.com/) username (see below), if you do not want to share your personal name. The fields `affiliation` and `e_mail` are **optional**, but sharing contact information is highly advisable for questions regarding your submission.
 
 
-# 3. Hierarchy information locating a page in the [Table of Contents](https://statproofbook.github.io/I/Table_of_Contents)
+# 3. Hierarchy information locating a page in the [Table of Contents](https://statproofbook.github.io/I/ToC)
 
 This section includes taxonomical information, placing a submission in the currently accepted page hierarchy:
 
@@ -55,7 +55,7 @@ definition: "Name of the definition"
 ```
 
 For further information, please see:
-* [Table of Contents](https://statproofbook.github.io/I/Table_of_Contents)
+* [Table of Contents](https://statproofbook.github.io/I/ToC)
 * [Wanted Theorems](https://docs.google.com/spreadsheets/d/1MIqVvAgcQL72HCPZ9KDaCZXZRVxBhkrEiLX1Dr7p4Kg/edit#gid=0)
 * [[Naming Conventions]]
 
@@ -110,7 +110,7 @@ Together with the date and time information from above, the information is provi
 
 > **Metadata:** ID: P1 \| shortcut: mvn-ltt \| author: [JoramSoch](https://github.com/JoramSoch) \| date: 2019-08-27, 12:14.
 
-Before entering `proof_id` and `definition_id`, you should check the chronological lists [Proof by Number](https://statproofbook.github.io/I/Proof_by_Number) and [Definition by Number](https://statproofbook.github.io/I/Definition_by_Number), usually containing all the proofs and definitions added to the archive so far. When entering `shortcut`, you should adhere to our [[naming conventions|Naming Conventions]].
+Before entering `proof_id` and `definition_id`, you should check the chronological lists [Proof by Number](https://statproofbook.github.io/I/PbN) and [Definition by Number](https://statproofbook.github.io/I/DbN), usually containing all the proofs and definitions added to the archive so far. When entering `shortcut`, you should adhere to our [[naming conventions|Naming Conventions]].
 
 When you enter your [GitHub username](https://www.wikidata.org/wiki/Property:P2037) into `username`, the metadata information at the bottom of the proof or definition [will link to your GitHub profile](https://statproofbook.github.io/credits/). If you do not fill the `username` field, the value of the field `author` (see above) will be used without hyperlink. If you also haven't filled the `author` field (although it's required), then the page author will be given as "unknown".
 
