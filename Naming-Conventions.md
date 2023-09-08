@@ -53,12 +53,12 @@ topic: "General linear model"
 theorem: "Maximum likelihood estimation"
 ```
 
-* Example: "[Probability density function](https://statproofbook.github.io/D/pdf)" (Definition)
+* Example: "[Joint cumulative distribution function](https://statproofbook.github.io/D/cdf-joint)" (Definition)
 
 ```yaml
-title: "Probability density function"
+title: "Joint cumulative distribution function"
 chapter: "General Theorems"
 section: "Probability theory"
-topic: "Probability functions"
-definition: "Probability density function"
+topic: "Cumulative distribution function"
+definition: "Joint cumulative distribution function"
 ```
