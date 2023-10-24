@@ -52,14 +52,18 @@ $$
 
 # Things to avoid
 
-1. **Do not** use a vertical bar (`|`) in in-line math, because it will be interpreted as indicating a table.
+1. **Do not** use a vertical bar (`|`) in in-line math, because it will be interpreted as indicating a table (Markdown).
 
    Solution: Use `\vert`, `\lvert`, `\rvert` or `\mid`, depending on your specific formula and context.
 
-2. **Do not** use two consecutive curly opening braces (`{{`) in any equation, because it will cause a build error.
+2. **Do not** use double blackslash (`\\`) in in-line math, because it will be converted to a single backslash (HTML).
+
+   Solution: Use `\\\\` or `\atop`, depending on your specific expression and requirements.
+
+3. **Do not** use two consecutive curly opening braces (`{{`) in any equation, because it will cause a build error (Jekyll).
 
    Solution: Put a space between the two braces in order to avoid the build error: `{ {`.
 
-3. **Do not** put anything after `$$` ending a stand-alone equation, because the equation will be displayed incorrectly.
+4. **Do not** put anything after `$$` ending a stand-alone equation, because the equation will be displayed incorrectly.
 
    Solution: Always leave an empty line after `$$`. Put `\; ,`, `\; ;` or `\; .` into the equation.
