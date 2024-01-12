@@ -100,17 +100,19 @@ shortcut: "-temp-"
 username: "StatProofBook"
 ```
 
-In the [definition template](https://raw.githubusercontent.com/StatProofBook/StatProofBook.github.io/master/D/-temp-.md), the first line reads as follows:
+In the [definition template](https://raw.githubusercontent.com/StatProofBook/StatProofBook.github.io/master/D/-temp-.md), these properties read as follows:
 
 ```yaml
 def_id: "D0"
+shortcut: "-temp-"
+username: "StatProofBook"
 ```
 
 Together with the date and time information from above, the information is provided [e.g. as follows](https://statproofbook.github.io/P/mvn-ltt):
 
 > **Metadata:** ID: P1 \| shortcut: mvn-ltt \| author: [JoramSoch](https://github.com/JoramSoch) \| date: 2019-08-27, 12:14.
 
-Before entering `proof_id` and `definition_id`, you should check the chronological lists [Proof by Number](https://statproofbook.github.io/I/PbN) and [Definition by Number](https://statproofbook.github.io/I/DbN), usually containing all the proofs and definitions added to the archive so far. When entering `shortcut`, you should adhere to our [[naming conventions|Naming Conventions]].
+Before entering `proof_id` and `def_id`, you should check the chronological lists [Proof by Number](https://statproofbook.github.io/I/PbN) and [Definition by Number](https://statproofbook.github.io/I/DbN), usually containing all the proofs and definitions added to the archive so far. When entering `shortcut`, you should adhere to our [[naming conventions|Naming Conventions]].
 
 When you enter your [GitHub username](https://www.wikidata.org/wiki/Property:P2037) into `username`, the metadata information at the bottom of the proof or definition [will link to your GitHub profile](https://statproofbook.github.io/credits/). If you do not fill the `username` field, the value of the field `author` (see above) will be used without hyperlink. If you also haven't filled the `author` field (although it's required), then the page author will be given as "unknown".
 
