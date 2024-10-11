@@ -1,9 +1,11 @@
-By nature, the proofs and definitions in "The Book of Statistical Proofs" use [mathematical notation](https://en.wikipedia.org/wiki/Mathematical_notation). On this page, we list recommendations how to denote certain statistical objects, e.g. [probabilities](https://statproofbook.github.io/D/prob), [distributions](https://statproofbook.github.io/D/dist) and [models](https://statproofbook.github.io/D/gm), separated by [StatProofBook chapters](https://statproofbook.github.io/I/ToC). Generally speaking, [StatProofBook contributors](https://statproofbook.github.io/contribute/) are not bound to this notation – that is, submitting as such is regarded as more desirable than submitting in form –, but contributors should try to adhere to the suggested notation as close as possible. For more information, see the [[guidelines on using LaTeX and MathJax|Using LaTeX and MathJax]].
+By nature, the proofs and definitions in "The Book of Statistical Proofs" use [mathematical notation](https://en.wikipedia.org/wiki/Mathematical_notation). On this page, we list recommendations how to denote certain statistical objects, e.g. [probabilities](https://statproofbook.github.io/D/prob), [distributions](https://statproofbook.github.io/D/dist) and [models](https://statproofbook.github.io/D/gm), separated by [StatProofBook chapters](https://statproofbook.github.io/I/ToC). Generally speaking, [StatProofBook contributors](https://statproofbook.github.io/contribute/) are not bound to this notation – that is, submitting as such is regarded as more desirable than submitting in form –, but contributors should try to adhere to the suggested notation as close as possible.
+
+For more information, see the [[guidelines on using LaTeX and MathJax|Using LaTeX and MathJax]].
 
 
 # Chapter I: General Theorems
 
-### Probability theory: Foundations
+### Probability theory: foundations
 
 * `E` – single random event
 * `A, B, C` – multiple random events
@@ -23,7 +25,7 @@ By nature, the proofs and definitions in "The Book of Statistical Proofs" use [m
 * `Q_X(p)` – quantile function (QF) a.k.a. inverse CDF.
 * `M_X(t)` – moment-generating function (MGF)
 
-### Probability theory: Moments
+### Probability theory: moments
 
 * `\mathrm{E}(X)` – expected value (mean)
 * `\mathrm{Var}(X)` – variance
@@ -41,13 +43,13 @@ By nature, the proofs and definitions in "The Book of Statistical Proofs" use [m
 * `S, S_{xy}` – sample covariance matrix
 * `R, R_{xy}` – sample correlation matrix
 
-### Probability theory: Other
+### Probability theory: other
 
 * `\mathrm{median}(X)` – median
 * `\mathrm{mode}(X)` – mode
 * `\sigma(X)` – standard deviation
-* `\mathrm{FWHM}(X)` - full width at half maximum
-* `\mathrm{min}, \mathrm{max}` - minimum, maximum
+* `\mathrm{FWHM}(X)` – full width at half maximum
+* `\mathrm{min}, \mathrm{max}` – minimum, maximum
 * `\mu_n(c)` – n-th moment about c
 * `\mu_n'` – n-th raw moment
 * `\mu_n` – n-th central moment
@@ -138,8 +140,8 @@ By nature, the proofs and definitions in "The Book of Statistical Proofs" use [m
 * `\hat{y}` – fitted/predicted data
 * `p(\theta|m)` – prior distribution
 * `p(\theta|y,m)` – posterior distribution
-* `p(y_{\mathrm{new}}|m)` – prior predictive distribution
-* `p(y_{\mathrm{new}}|y,m)` – posterior predictive distribution
+* `p(y_\mathrm{new}|m)` – prior predictive distribution
+* `p(y_\mathrm{new}|y,m)` – posterior predictive distribution
 * `p(y|m)` – marginal likelihood
 * `\log p(y|m)` – log model evidence
 
@@ -155,11 +157,11 @@ By nature, the proofs and definitions in "The Book of Statistical Proofs" use [m
 * `n` – number of observations
 * `v` – number of measurements
 * `p` – number of regressors
-* `y_i` – i-th observation
-* `y_j` – j-th measurement
-* `y_{ij}` – i-th observation of j-th measurement
-* `y_{ij}` – j-th observation of i-th category
-* `y_{ijk}` – k-th observation of (i,j)-th cell
+* `y_i` – i-th observation (univariate GLM)
+* `y_{ij}` – i-th observation of j-th measurement (multivariate GLM)
+* `y_{ij}` – j-th observation of i-th category (one-way ANOVA)
+* `y_{ijk}` – k-th observation of (i,j)-th cell (two-way ANOVA)
+* `y = \left\lbrace y_1, \ldots, y_n \right\rbrace` – data set consisting of n data points
 
 
 # Chapter IV: Model Selection
