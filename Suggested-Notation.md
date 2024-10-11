@@ -3,14 +3,18 @@ By nature, the proofs and definitions in "The Book of Statistical Proofs" use [m
 
 # Chapter I: General Theorems
 
-* `A, B, C` – arbitrary random events
+### Probability theory: Foundations
+
+* `E` – single random event
+* `A, B, C` – multiple random events
 * `A_1, \ldots, A_k` – mutually exclusive random events
 * `\bar{A}, \bar{B}, \bar{C}` – complements of random events
 * `X, Y, Z` – scalar random variables, random vectors or random matrices
 * `x, y, z` – realizations or values of random variables (exception: random matrices)
 * `\mathcal{X}, \mathcal{Y}, \mathcal{Z}` – sets of possible values of random variables
 * `x \in \mathcal{X}, y \in \mathcal{Y}, z \in \mathcal{Z}` – indexing all possible values
-* `p(x), q(x)` – probability densities or probability masses
+* `P(A), P(B), P(C)` – axiomatic definition of probability
+* `p(x), q(x)` – (marginal) probability densities or probability masses
 * `\mathrm{Pr}(X=a), \mathrm{Pr}(X \in A)` – specific statements about random variables
 * `p(x,y)` – joint probability
 * `p(x|y)` – conditional probability
@@ -18,13 +22,39 @@ By nature, the proofs and definitions in "The Book of Statistical Proofs" use [m
 * `F_X(x)` – cumulative distribution function (CDF)
 * `Q_X(p)` – quantile function (QF) a.k.a. inverse CDF.
 * `M_X(t)` – moment-generating function (MGF)
+
+### Probability theory: Moments
+
 * `\mathrm{E}(X)` – expected value (mean)
 * `\mathrm{Var}(X)` – variance
+* `\mathrm{Skew}(X)` – skewness
 * `\mathrm{Cov}(X,Y)` – covariance
 * `\mathrm{Corr}(X,Y)` – correlation
 * `\Sigma_{XX}` – covariance matrix
 * `C_{XX}` – correlation matrix
-* `\mu_n` – n-th (central) moment
+* `x = \left\lbrace x_1, \ldots, x_n \right\rbrace` – sample
+* `\bar{x}` – sample mean
+* `s^2, s_x^2` – sample variance
+* `\hat{s}, \hat{s}_x` – sample skewness
+* `s_{xy}` – sample covariance
+* `r_{xy}` – sample correlation
+* `S, S_{xy}` – sample covariance matrix
+* `R, R_{xy}` – sample correlation matrix
+
+### Probability theory: Other
+
+* `\mathrm{median}(X)` – median
+* `\mathrm{mode}(X)` – mode
+* `\sigma(X)` – standard deviation
+* `\mathrm{FWHM}(X)` - full width at half maximum
+* `\mathrm{min}, \mathrm{max}` - minimum, maximum
+* `\mu_n(c)` – n-th moment about c
+* `\mu_n'` – n-th raw moment
+* `\mu_n` – n-th central moment
+* `\mu_n^{*}` – n-th standardized moment
+
+### Information theory
+
 * `\mathrm{H}(X)` – (Shannon) entropy
 * `\mathrm{H}(X|Y)` – conditional entropy
 * `\mathrm{H}(X,Y)` – joint entropy (of two random variables)
@@ -40,23 +70,80 @@ By nature, the proofs and definitions in "The Book of Statistical Proofs" use [m
 
 # Chapter II: Probability Distributions
 
+### General notation
+
 * `\lambda` – hyper-parameters, parameters of a distribution
 * `\mathcal{D}(\lambda)` – parametrized probability distribution
 * `X \sim \mathcal{D}(\lambda)` – random variable following probability distribution
-* `p(x|\lambda) = \mathcal{D}(x; \lambda)` – PDF or PMF of probability distribution
-* `\int_{-\infty}^x \mathcal{D}(z; \lambda) \, \mathrm{d}z` – CDF of probability distribution
-* `Y = AX + b` – linear transformation of random variable
-* `\mu` – mean of random variable
-* `\Sigma` – covariance of random variable
-* `\mathcal{N}(\mu, \Sigma)` – multivariate normal distribution
+* `f_X(x) = \mathcal{D}(x; \lambda)` – PDF or PMF of probability distribution
+* `F_X(x) = \int_{-\infty}^x \mathcal{D}(z; \lambda) \, \mathrm{d}z` – CDF of probability distribution
+* `Y = \sum_{i=1}^p a_i X_i` – linear combination of random variables
+* `Y = AX + b` – linear transformation of random variable(s)
 * `\mathrm{E}(X)` – expected value of random variable
 * `\mathrm{median}(X)` – median of random variable
 * `\mathrm{mode}(X)` – mode of random variable
 * `\mathrm{Var}(X)` – variance of random variable
 * `\mathrm{Cov}(X)` – covariance of random vector
 
+### Specific distributions: discrete
+
+* `\mathcal{U}(a,b)` – discrete uniformation distribution
+* `\mathrm{Bern}(p)` – Bernoulli distribution
+* `\mathrm{Bin}(n,p)` – binomial distribution
+* `\mathrm{BetBin}(n,\alpha,\beta)` – beta-binomial distribution
+* `\mathrm{BetBin}(n,\alpha,\beta)` – beta-binomial distribution
+* `\mathrm{Poiss}(\lambda)` – Poisson distribution
+* `\mathrm{Cat}([p_1,\ldots,p_k])` – categorical distribution
+* `\mathrm{Mult}(n,[p_1,\ldots,p_k])` – multinomial distribution
+
+### Specific distributions: univariate continuous
+
+* `\mathcal{U}(a,b)` – continuous uniformation distribution
+* `\mathcal{N}(\mu, \sigma^2)` – univariate normal distribution
+* `t(\nu)` – univariate t-distribution
+* `\mathrm{Gam}(a,b)` – gamma distribution
+* `\mathrm{Exp}(\lambda)` – exponential distribution
+* `\ln \mathcal{N}(\mu, \sigma^2)` – log-normal distribution
+* `\chi^2(k)` – chi-squared distribution
+* `\ln \mathcal{N}(\mu, \sigma^2)` – log-normal distribution
+* `F(d_1,d_2)` – F-distribution
+* `\mathrm{Bet}(\alpha,\beta)` – beta distribution
+* `\mathrm{Wald}(\gamma, \alpha)` – Wald distribution
+* `\mathrm{ex-Gaussian}(\mu, \sigma, \lambda)` – ex-Gaussian distribution
+
+### Specific distributions: multivariate continuous
+
+* `\mathcal{N}(\mu, \Sigma)` – multivariate normal distribution
+* `t(\mu, \Sigma, \nu)` – multivariate t-distribution
+* `\mathrm{NG}(\mu, \Lambda, a, b)` – normal-gamma distribution
+* `\mathrm{Dir}(\alpha)` – Dirichlet distribution
+* `\mathcal{MN}(M, U, V)` – matrix-normal distribution
+* `\mathcal{W}(V, n)` – Wishart distribution
+* `\mathrm{NW}(M, U, V, \nu)` – normal-Wishart distribution
+
 
 # Chapter III: Statistical Models
+
+### General notation
+
+* `y` – measured data
+* `m` – generative model
+* `\theta` – model parameters
+* `\lambda` – model hyper-parameters
+* `\mathcal{L}_m(\theta)` – likelihood function
+* `p(y|\theta,m)` – likelihood function
+* `\mathrm{LL}(\theta)` – log-likelihood function
+* `\hat{\theta}` – estimated model parameters (maximum likelihood)
+* `\hat{\theta}_\mathrm{MAP}` – estimated model parameters (maximum-a-posteriori)
+* `\hat{y}` – fitted/predicted data
+* `p(\theta|m)` – prior distribution
+* `p(\theta|y,m)` – posterior distribution
+* `p(y_{\mathrm{new}}|m)` – prior predictive distribution
+* `p(y_{\mathrm{new}}|y,m)` – posterior predictive distribution
+* `p(y|m)` – marginal likelihood
+* `\log p(y|m)` – log model evidence
+
+### Linear models
 
 * `y, Y` – univariate/multivariate measured data
 * `x, X` – single predictor/design matrix
@@ -71,33 +158,32 @@ By nature, the proofs and definitions in "The Book of Statistical Proofs" use [m
 * `y_i` – i-th observation
 * `y_j` – j-th measurement
 * `y_{ij}` – i-th observation of j-th measurement
-* `m` – generative model
-* `\theta` – model parameters
-* `\lambda` – model hyper-parameters
-* `p(y|\theta,m)` – likelihood function
-* `\mathrm{LL}(\theta)` – log-likelihood function
-* `\hat{\theta}` – estimated model parameters
-* `\hat{y}` – fitted/predicted data
-* `p(\theta|m)` – prior distribution
-* `p(\theta|y,m)` – posterior distribution
-* `p(y|m)` – marginal likelihood
-* `\log p(y|m)` – log model evidence
+* `y_{ij}` – j-th observation of i-th category
+* `y_{ijk}` – k-th observation of (i,j)-th cell
 
 
 # Chapter IV: Model Selection
+
+### General notation
+
+* `y` – measured data
+* `m` – generative model
+* `f` – generative model family
+* `n` – number of observations
+* `k` – number of free model parameters
+
+### Model selection criteria
 
 * `\sigma^2` – noise variance
 * `\hat{\sigma}^2` – residual variance
 * `R^2` – coefficient of determination
 * `R^2_\mathrm{adj}` – adjusted coefficient of determination
 * `\mathrm{SNR}` – signal-to-noise ratio
-* `y` – measured data
-* `m` – generative model
-* `f` – generative model family
-* `n` – number of observations
-* `k` – number of free model parameters
 * `\mathrm{MLL}{m}` – maximum log-likelihood
 * `\mathrm{IC}{m}` – information criterion
+
+### Bayesian model selection
+
 * `p(y|m)` – model evidence
 * `\mathrm{LME}{m}` – log model evidence
 * `\mathrm{Acc}{m}` – (Bayesian) model accuracy (term)
