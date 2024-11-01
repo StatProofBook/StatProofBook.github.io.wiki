@@ -67,3 +67,7 @@ $$
 4. **Do not** put anything after `$$` ending a stand-alone equation, because the equation will be displayed incorrectly.
 
    Solution: Always leave an empty line after `$$`. Put `\; ,`, `\; ;` or `\; .` into the equation.
+
+5. **Sometimes**, in-line equations containing `}_` fail to render due to interactions of Markdown and MathJax.
+
+   Solution: Replace `_` by `\_`. For more information, see [this Stackoverflow post](https://stackoverflow.com/q/77375192).
