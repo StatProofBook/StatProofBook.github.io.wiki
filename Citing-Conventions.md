@@ -147,7 +147,28 @@ sources:
 
 which gives rise to the following output:
 
-* Turlapaty, Anish (2013): "Gamma random variable: mean & variance"; in: *YouTube*, retrieved on 2020-05-19; URL: <https://www.youtube.com/watch?v=Sy4wP-Y2dmA>. 
+* Turlapaty, Anish (2013): "Gamma random variable: mean & variance"; in: *YouTube*, retrieved on 2020-05-19; URL: <https://www.youtube.com/watch?v=Sy4wP-Y2dmA>.
+
+
+# Citing Twitter/X
+
+* Example: "[Moment-generating function of a sum of independent random variables](https://statproofbook.github.io/P/mgf-sumind)"
+
+[Twitter/X posts](https://www.x.com/) may be cited as follows
+
+```yaml
+sources:
+  - authors: "Probability Fact"
+    year: 2021
+    title: "If X and Y are independent, the moment generating function (MGF)"
+    in: "X"
+    pages: "retrieved on 2024-11-08"
+    url: "https://x.com/ProbFact/status/1468264616706859016"
+```
+
+which gives rise to the following output:
+
+* Probability Fact (2021): "If X and Y are independent, the moment generating function (MGF)"; in: *X*, retrieved on 2024-11-08; URL: <https://x.com/ProbFact/status/1468264616706859016>. 
 
 
 # Not citing a source
