@@ -89,10 +89,9 @@ For more information, see the [[guidelines on using LaTeX and MathJax|Using LaTe
 
 ### Specific distributions: discrete
 
-* `\mathcal{U}(a,b)` – discrete uniformation distribution
+* `\mathcal{U}(a, b)` – discrete uniformation distribution
 * `\mathrm{Bern}(p)` – Bernoulli distribution
-* `\mathrm{Bin}(n,p)` – binomial distribution
-* `\mathrm{BetBin}(n,\alpha,\beta)` – beta-binomial distribution
+* `\mathrm{Bin}(n, p)` – binomial distribution
 * `\mathrm{BetBin}(n,\alpha,\beta)` – beta-binomial distribution
 * `\mathrm{Poiss}(\lambda)` – Poisson distribution
 * `\mathrm{Cat}([p_1,\ldots,p_k])` – categorical distribution
@@ -100,7 +99,7 @@ For more information, see the [[guidelines on using LaTeX and MathJax|Using LaTe
 
 ### Specific distributions: univariate continuous
 
-* `\mathcal{U}(a,b)` – continuous uniformation distribution
+* `\mathcal{U}(a, b)` – continuous uniformation distribution
 * `\mathcal{N}(\mu, \sigma^2)` – univariate normal distribution
 * `t(\nu)` – univariate t-distribution
 * `\mathrm{Gam}(a,b)` – gamma distribution
@@ -108,8 +107,8 @@ For more information, see the [[guidelines on using LaTeX and MathJax|Using LaTe
 * `\ln \mathcal{N}(\mu, \sigma^2)` – log-normal distribution
 * `\chi^2(k)` – chi-squared distribution
 * `\ln \mathcal{N}(\mu, \sigma^2)` – log-normal distribution
-* `F(d_1,d_2)` – F-distribution
-* `\mathrm{Bet}(\alpha,\beta)` – beta distribution
+* `F(d_1, d_2)` – F-distribution
+* `\mathrm{Bet}(\alpha, \beta)` – beta distribution
 * `\mathrm{Wald}(\gamma, \alpha)` – Wald distribution
 * `\mathrm{ex-Gaussian}(\mu, \sigma, \lambda)` – ex-Gaussian distribution
 
