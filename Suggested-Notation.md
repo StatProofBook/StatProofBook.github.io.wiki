@@ -10,14 +10,14 @@ For more information, see the [[guidelines on using LaTeX and MathJax|Using LaTe
 * `E` – single random event
 * `A, B, C` – multiple random events
 * `A_1, \ldots, A_k` – mutually exclusive random events
-* `\bar{A}, \bar{B}, \bar{C}` – complements of random events
+* `\overline{A}, \overline{B}, \overline{C}` – complements of random events
 * `X, Y, Z` – scalar random variables, random vectors or random matrices
 * `x, y, z` – realizations or values of random variables (exception: random matrices)
 * `\mathcal{X}, \mathcal{Y}, \mathcal{Z}` – sets of possible values of random variables
 * `x \in \mathcal{X}, y \in \mathcal{Y}, z \in \mathcal{Z}` – indexing all possible values
-* `P(A), P(B), P(C)` – axiomatic definition of probability
-* `p(x), q(x)` – (marginal) probability densities or probability masses
+* `p(A), p(B), p(C)` – axiomatic definition of probability
 * `\mathrm{Pr}(X=a), \mathrm{Pr}(X \in A)` – specific statements about random variables
+* `p(x), q(x)` – (marginal) probability densities or probability masses
 * `p(x,y)` – joint probability
 * `p(x|y)` – conditional probability
 * `f_X(x)` – probability density (PDF) or probability mass function (PMF)
@@ -32,6 +32,7 @@ For more information, see the [[guidelines on using LaTeX and MathJax|Using LaTe
 * `\mathrm{Skew}(X)` – skewness
 * `\mathrm{Cov}(X,Y)` – covariance
 * `\mathrm{Corr}(X,Y)` – correlation
+* `\sigma(X)` – standard deviation
 * `\Sigma_{XX}` – covariance matrix
 * `C_{XX}` – correlation matrix
 * `x = \left\lbrace x_1, \ldots, x_n \right\rbrace` – sample
@@ -47,7 +48,6 @@ For more information, see the [[guidelines on using LaTeX and MathJax|Using LaTe
 
 * `\mathrm{median}(X)` – median
 * `\mathrm{mode}(X)` – mode
-* `\sigma(X)` – standard deviation
 * `\mathrm{FWHM}(X)` – full width at half maximum
 * `\mathrm{min}, \mathrm{max}` – minimum, maximum
 * `\mu_n(c)` – n-th moment about c
@@ -81,6 +81,7 @@ For more information, see the [[guidelines on using LaTeX and MathJax|Using LaTe
 * `F_X(x) = \int_{-\infty}^x \mathcal{D}(z; \lambda) \, \mathrm{d}z` – CDF of probability distribution
 * `Y = \sum_{i=1}^p a_i X_i` – linear combination of random variables
 * `Y = AX + b` – linear transformation of random variable(s)
+* `\exp[x], \exp \left[ x \right]` – exponential function
 * `\mathrm{E}(X)` – expected value of random variable
 * `\mathrm{median}(X)` – median of random variable
 * `\mathrm{mode}(X)` – mode of random variable
@@ -132,13 +133,13 @@ For more information, see the [[guidelines on using LaTeX and MathJax|Using LaTe
 * `\theta` – model parameters
 * `\lambda` – model hyper-parameters
 * `\mathcal{L}_m(\theta)` – likelihood function
-* `p(y|\theta,m)` – likelihood function
+* `p(y|\theta,m), p(y|\theta)` – likelihood function
 * `\mathrm{LL}(\theta)` – log-likelihood function
 * `\hat{\theta}` – estimated model parameters (maximum likelihood)
 * `\hat{\theta}_\mathrm{MAP}` – estimated model parameters (maximum-a-posteriori)
 * `\hat{y}` – fitted/predicted data
-* `p(\theta|m)` – prior distribution
-* `p(\theta|y,m)` – posterior distribution
+* `p(\theta|m), p(\theta)` – prior distribution
+* `p(\theta|y,m), p(\theta|y)` – posterior distribution
 * `p(y_\mathrm{new}|m)` – prior predictive distribution
 * `p(y_\mathrm{new}|y,m)` – posterior predictive distribution
 * `p(y|m)` – marginal likelihood
